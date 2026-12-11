@@ -61,6 +61,7 @@ class MethodRewriteTest {
 
         assertEquals(".method public a()V", found.header)
         assertTrue(body.contains("return-void"), "the matched method lost its body")
+        
         assertFalse(body.contains(".method public b()V"), "the span swallowed the next method")
     }
 
@@ -112,6 +113,7 @@ class MethodRewriteTest {
         )
     }
 }
+
 
 
 
